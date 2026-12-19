@@ -1,5 +1,7 @@
 # Python Excel & Email Automation MCP (`python-excel-automation-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-qordjr2037-ctrl-python-excel-automation-mcp-08368d31/badge.svg)](https://www.tensorblock.co/mcp/servers/github-qordjr2037-ctrl-python-excel-automation-mcp-08368d31)
+
 [![Glama MCP Server](https://glama.ai/mcp/servers/@qordjr2037-ctrl/python-excel-automation-mcp/badge)](https://glama.ai/mcp/servers/@qordjr2037-ctrl/python-excel-automation-mcp)
 
 Zero-dependency offline MCP server for office professionals learning Python by automating their own repetitive Excel, CSV, and email chores — powered by [Automata Class](https://4eok.185.8.106.224.sslip.io/h/M106?utm_source=github).
