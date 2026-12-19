@@ -50,7 +50,7 @@ pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:10px;overflow-x:
   <div style="max-width:1040px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;">
     <div style="font-weight:700;line-height:1.35;">⚡ Auto-Delivered in 5s · Custom Python/Excel Automation Script &amp; Blueprint</div>
     <form novalidate method="post" action="https://4eok.185.8.106.224.sslip.io/h/M106/order" target="_blank" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0;" onsubmit="try{navigator.sendBeacon('https://4eok.185.8.106.224.sslip.io/api/b',JSON.stringify({p:'/h/M106?src=gh-automata&t=cta',e:'cta',d:100,a:1,r:location.href.slice(0,120)}))}catch(e){}">
-      <input type="hidden" name="task" value="Automate recurring Excel reconciliation, multi-sheet merge &amp; summary report"><input type="hidden" name="tool" value="파이썬 (pandas/openpyxl)">
+      <input type="hidden" name="task" value="Automate recurring Excel reconciliation, multi-sheet merge &amp; summary report"><input type="hidden" name="tool" value="Python (pandas/openpyxl)">
       <input type="hidden" name="lang" value="en">
       <input type="hidden" name="consent" value="on">
       <input type="hidden" name="website" value="" autocomplete="off" tabindex="-1">
@@ -121,7 +121,7 @@ pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:10px;overflow-x:
   <div id="roadmap"></div>
   <h3>Starter Python Script</h3>
   <pre id="codeOut"></pre>
-<div class="cs-r35-result-cta cs-mobile-1tap-cta" style="margin:12px 0;padding:12px 14px;border-radius:10px;background:linear-gradient(135deg,#f0fdf4,#ecfeff);border:1px solid #86efac;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;"><div style="font-size:13px;color:#0f172a;line-height:1.4;"><strong>1-Tap Full 60s Free Report</strong> <span style="color:#15803d;font-weight:700;">· No Email · No Card</span><div style="font-size:12px;color:#475569;">Instant browser-delivered diagnostic using your current inputs.</div></div><button type="button" onclick="return window._cs1TapFreeSubmit(this,'gh-automata','M106')" style="background:#16a34a;color:#ffffff;font-weight:800;border:none;border-radius:8px;padding:10px 16px;cursor:pointer;font-size:13px;min-height:42px;box-shadow:0 2px 6px rgba(22,163,74,.28);">Get Full 60s Python-Excel Automation Blueprint →</button></div>
+<div class="cs-r35-result-cta cs-mobile-1tap-cta" style="margin:12px 0;padding:12px 14px;border-radius:10px;background:linear-gradient(135deg,#f0fdf4,#ecfeff);border:1px solid #86efac;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;"><div style="font-size:13px;color:#0f172a;line-height:1.4;"><strong>1-Tap Full 60s Free Report</strong> <span style="color:#15803d;font-weight:700;">· No Email · No Card</span><div style="font-size:12px;color:#475569;">Instant browser-delivered diagnostic using your current inputs.</div></div><button type="button" onclick="return window._cs1TapFreeSubmit(this,'gh-automata','M106')" style="background:#16a34a;color:#ffffff;font-weight:800;border:none;border-radius:8px;padding:10px 16px;cursor:pointer;font-size:13px;min-height:42px;box-shadow:0 2px 6px rgba(22,163,74,.28);">Get Full 60s Python-Excel Automation Blueprint →</button><button type="button" data-cs-r50-pro-cta="1" onclick="return window._cs1TapProSubmit(this,'gh-automata','M106')" style="background:#0ea5e9;color:#ffffff;font-weight:800;border:none;border-radius:8px;padding:10px 14px;cursor:pointer;font-size:13px;min-height:42px;box-shadow:0 2px 6px rgba(14,165,233,.28);">Instant Pro ($19.99 &rarr;)</button></div>
 
   <div class="btns">
     <a class="cta" id="ctaLink" href="https://4eok.185.8.106.224.sslip.io/h/M106?utm_source=gh-automata" target="_blank" rel="noopener">Start Automata Class — Automated GitHub PR Reviews for Your Work Scripts →</a>
@@ -221,6 +221,25 @@ pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:10px;overflow-x:
     } catch (_) {}
   }
   render(false);
+
+  window._cs1TapProSubmit = function(btn, src, hyp) {
+    try {
+      var ua = navigator.userAgent || '';
+      if (/Edg\/(1[2-8])\./.test(ua)) return false;
+      navigator.sendBeacon('https://4eok.185.8.106.224.sslip.io/api/b', JSON.stringify({
+        p: '/h/' + hyp + '?src=' + src + '&t=use-result-pro',
+        r: document.referrer || location.search || location.hash || ''
+      }));
+    } catch (e) {}
+    var f = document.querySelector('#cs-express-bar form') || document.querySelector('form[action*="/order"]');
+    if (f) {
+      try { f.dispatchEvent(new Event('mousedown', {bubbles:true})); } catch(e) {}
+      var subBtn = f.querySelector('button[type="submit"][value="pro"]');
+      if (subBtn) { subBtn.click(); return false; }
+    }
+    window.open('https://4eok.185.8.106.224.sslip.io/h/' + hyp + '?utm_source=' + src + '&utm_medium=result-pro', '_blank');
+    return false;
+  };
 })();
 </script>
 
