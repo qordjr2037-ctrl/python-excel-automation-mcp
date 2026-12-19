@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qordjr2037-ctrl/python-excel-automation-mcp",
+  "title": "Automata Class Python Excel & Email Automation MCP",
+  "description": "Offline Python Excel/CSV/email automation ROI auditor, 4-week custom curriculum & starter script MCP.",
+  "repository": {
+    "url": "https://github.com/qordjr2037-ctrl/python-excel-automation-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/qordjr2037-ctrl/python-excel-automation-mcp/releases/download/v0.1.0/python-excel-automation-mcp-0.1.0.mcpb",
+      "fileSha256": "e68e721da0abbafda5bf8766ffa84e123b748caba1c530a24dc152c2ca7d2522",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

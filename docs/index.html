@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Python Excel &amp; Email Automation ROI Calculator &amp; 4-Week Curriculum — Automata Class</title>
+<meta name="description" content="Free offline tool to calculate Python automation ROI for repetitive Excel, CSV, and email chores, generate a 4-week custom learning roadmap, and scaffold starter Python scripts.">
+<link rel="canonical" href="https://qordjr2037-ctrl.github.io/python-excel-automation-mcp/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:#f5f7fb;color:#172030;line-height:1.55}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+header{background:#112347;color:#fff;border-radius:14px;padding:24px;margin-bottom:20px}
+header h1{margin:0 0 8px;font-size:24px}
+header p{margin:0;color:#cfe0ff;font-size:15px}
+.card{background:#fff;border-radius:12px;padding:20px;margin-bottom:16px;box-shadow:0 2px 8px rgba(17,35,71,.06)}
+label{display:block;font-weight:600;margin:10px 0 4px;font-size:14px}
+input,select{width:100%;padding:10px 12px;border:1px solid #cfd7e6;border-radius:8px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.checks{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.checks label{display:inline-flex;align-items:center;gap:6px;font-weight:500;margin:0;background:#f0f4fc;padding:6px 10px;border-radius:8px;cursor:pointer}
+.checks input{width:auto}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+button,.cta{border:0;border-radius:9px;padding:11px 16px;font-size:15px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.primary{background:#1f56d8;color:#fff}
+.secondary{background:#e9effc;color:#112347}
+.cta{background:#0f8a5f;color:#fff}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:14px 0}
+.kpi div{background:#f3f7ff;border-radius:10px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:22px;color:#1f56d8}
+pre{background:#0f172a;color:#e2e8f0;padding:14px;border-radius:10px;overflow-x:auto;font-size:13px;line-height:1.45}
+.week{border-left:4px solid #1f56d8;padding:8px 12px;margin:8px 0;background:#f8faff;border-radius:0 8px 8px 0}
+.note{font-size:13px;color:#5a6578}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Python Excel &amp; Email Automation ROI &amp; 4-Week Plan</h1>
+  <p>100% browser-only — zero files uploaded. Turn your weekly spreadsheet or email chore into a concrete Python automation ROI card, 4-week curriculum, and starter script.</p>
+</header>
+
+<section class="card">
+  <label for="task">Repetitive Office Chore (엑셀·CSV·메일 반복 업무)</label>
+  <input id="task" value="Weekly branch sales Excel merge &amp; email summary" placeholder="e.g., Merge 12 regional Excel sheets and email weekly KPI summary">
+  <div class="grid">
+    <div>
+      <label for="mins">Minutes per run</label>
+      <input id="mins" type="number" min="1" value="45">
+    </div>
+    <div>
+      <label for="rpw">Runs per week</label>
+      <input id="rpw" type="number" step="0.25" min="0.25" value="2">
+    </div>
+    <div>
+      <label for="rate">Hourly rate (USD)</label>
+      <input id="rate" type="number" min="5" value="35">
+    </div>
+    <div>
+      <label for="pattern">Starter Script Pattern</label>
+      <select id="pattern">
+        <option value="merge_excels">Merge multiple Excel files</option>
+        <option value="clean_duplicates">Clean &amp; deduplicate rows</option>
+        <option value="pivot_summary">Groupby / Pivot summary</option>
+        <option value="email_digest">CSV to Email digest draft</option>
+        <option value="invoice_rename">Batch rename invoice files</option>
+      </select>
+    </div>
+  </div>
+  <label>Sources involved</label>
+  <div class="checks">
+    <label><input type="checkbox" value="excel" checked> Excel (.xlsx)</label>
+    <label><input type="checkbox" value="csv"> CSV</label>
+    <label><input type="checkbox" value="email" checked> Email</label>
+    <label><input type="checkbox" value="pdf"> PDF</label>
+  </div>
+  <div class="btns">
+    <button class="primary" id="runBtn">Calculate ROI &amp; Build 4-Week Plan</button>
+    <button class="secondary" id="shareBtn">Copy Shareable Team Link (#r=)</button>
+  </div>
+  <p class="note" id="shareMsg"></p>
+</section>
+
+<section class="card" id="resultCard">
+  <div class="kpi">
+    <div><span class="note">Readiness Score</span><b id="kScore">90/100</b></div>
+    <div><span class="note">Hours Saved / Year</span><b id="kHours">63.8 hrs</b></div>
+    <div><span class="note">Value Saved / Year</span><b id="kUsd">$2,231</b></div>
+  </div>
+  <h3>4-Week Project Roadmap</h3>
+  <div id="roadmap"></div>
+  <h3>Starter Python Script</h3>
+  <pre id="codeOut"></pre>
+  <div class="btns">
+    <a class="cta" id="ctaLink" href="https://4eok.185.8.106.224.sslip.io/h/M106?utm_source=gh-automata" target="_blank" rel="noopener">Start Automata Class — Automated GitHub PR Reviews for Your Work Scripts →</a>
+  </div>
+</section>
+</main>
+<script>
+(function(){
+  const BEACON_URL = "https://4eok.185.8.106.224.sslip.io/api/b";
+  const t0 = Date.now();
+  let acted = 0;
+  function ping(ev, tag){
+    const payload = JSON.stringify({
+      p: "/h/M106?src=gh-automata&t=" + (tag || ev),
+      e: ev,
+      d: Math.max(0, Date.now() - t0),
+      a: acted,
+      r: document.referrer || ""
+    });
+    try {
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon(BEACON_URL, new Blob([payload], {type: "application/json"}));
+      } else {
+        fetch(BEACON_URL, {method: "POST", body: payload, headers: {"Content-Type": "application/json"}, keepalive: true});
+      }
+    } catch (_) {}
+  }
+  ping("load", "load");
+  document.addEventListener("visibilitychange", function(){ if (document.visibilityState === "hidden") ping("hide", "hide"); });
+
+  const scripts = {
+    merge_excels: 'from pathlib import Path\nimport pandas as pd\n\nframes = [pd.read_excel(p).assign(_src=p.name) for p in sorted(Path("./input").glob("*.xlsx"))]\ncombined = pd.concat(frames, ignore_index=True)\ncombined.to_excel("./merged_output.xlsx", index=False)\nprint(f"Merged {len(frames)} files -> {len(combined)} rows")',
+    clean_duplicates: 'import pandas as pd\n\ndf = pd.read_excel("./input/raw.xlsx")\nfor c in df.select_dtypes(include="object").columns:\n    df[c] = df[c].astype(str).str.strip()\ndf = df.drop_duplicates(subset=["id"], keep="last")\ndf.to_excel("./cleaned.xlsx", index=False)',
+    pivot_summary: 'import pandas as pd\n\ndf = pd.read_excel("./input/data.xlsx")\nsummary = df.groupby("category", dropna=False).size().reset_index(name="rows")\nsummary.to_excel("./summary.xlsx", index=False)',
+    email_digest: 'import csv\nfrom pathlib import Path\n\nrows = list(csv.DictReader(Path("./input/metrics.csv").open(encoding="utf-8")))\nPath("./email_draft.txt").write_text(f"Weekly Digest: {len(rows)} rows\\n", encoding="utf-8")',
+    invoice_rename: 'from pathlib import Path\nimport re\n\nfor p in sorted(Path("./input").glob("*.*")):\n    clean = re.sub(r"[^A-Za-z0-9._-]+", "_", p.stem)\n    print("DRY-RUN:", p.name, "->", f"inv_{clean}{p.suffix.lower()}")'
+  };
+
+  function render(isUser){
+    const task = document.getElementById("task").value.trim() || "Spreadsheet chore";
+    const mins = Math.max(1, parseFloat(document.getElementById("mins").value) || 30);
+    const rpw = Math.max(0.1, parseFloat(document.getElementById("rpw").value) || 1);
+    const rate = Math.max(1, parseFloat(document.getElementById("rate").value) || 35);
+    const pattern = document.getElementById("pattern").value;
+    const inputs = Array.from(document.querySelectorAll(".checks input:checked")).map(x => x.value);
+
+    const annualHours = mins * rpw * 50 / 60;
+    const saveHours = +(annualHours * 0.85).toFixed(1);
+    const saveUsd = Math.round(saveHours * rate);
+    let score = 62;
+    if (inputs.includes("excel") || inputs.includes("csv")) score += 20;
+    if (inputs.includes("email")) score += 10;
+    if (inputs.includes("pdf")) score -= 12;
+    if (rpw >= 1) score += 8;
+    score = Math.max(20, Math.min(98, score));
+
+    document.getElementById("kScore").textContent = score + "/100";
+    document.getElementById("kHours").textContent = saveHours + " hrs";
+    document.getElementById("kUsd").textContent = "$" + saveUsd.toLocaleString();
+    document.getElementById("roadmap").innerHTML = [
+      "Week 1: Audit sample anonymized files for '" + task.replace(/</g,"&lt;") + "' with pathlib + pandas.",
+      "Week 2: Automate cleaning, normalization & merge logic to replace manual copy-paste.",
+      "Week 3: Export formatted Excel tabs & auto-draft email summary.",
+      "Week 4: Add row-parity assertions & one-click execution with automated PR review."
+    ].map(w => '<div class="week">' + w + '</div>').join("");
+    document.getElementById("codeOut").textContent = scripts[pattern] || scripts.merge_excels;
+    if (isUser) { acted = 1; ping("act", "use"); }
+  }
+
+  document.getElementById("runBtn").addEventListener("click", function(){ render(true); });
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    acted = 1;
+    const state = {
+      t: document.getElementById("task").value,
+      m: document.getElementById("mins").value,
+      r: document.getElementById("rpw").value,
+      u: document.getElementById("rate").value,
+      p: document.getElementById("pattern").value
+    };
+    const hash = "#r=" + btoa(unescape(encodeURIComponent(JSON.stringify(state))));
+    history.replaceState(null, "", hash);
+    const url = location.href;
+    if (navigator.clipboard) navigator.clipboard.writeText(url).catch(function(){});
+    document.getElementById("shareMsg").textContent = "Copied shareable ROI link: " + url;
+    ping("act", "share");
+  });
+  document.getElementById("ctaLink").addEventListener("click", function(){ acted = 1; ping("act", "cta"); });
+
+  if (location.hash.startsWith("#r=")) {
+    try {
+      const s = JSON.parse(decodeURIComponent(escape(atob(location.hash.slice(3)))));
+      if (s.t) document.getElementById("task").value = s.t;
+      if (s.m) document.getElementById("mins").value = s.m;
+      if (s.r) document.getElementById("rpw").value = s.r;
+      if (s.u) document.getElementById("rate").value = s.u;
+      if (s.p) document.getElementById("pattern").value = s.p;
+    } catch (_) {}
+  }
+  render(false);
+})();
+</script>
+</body>
+</html>

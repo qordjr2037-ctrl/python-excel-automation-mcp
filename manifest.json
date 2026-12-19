@@ -1,0 +1,39 @@
+{
+  "manifest_version": "0.3",
+  "name": "python-excel-automation-mcp",
+  "display_name": "Automata Class Python Excel & Email Automation MCP",
+  "version": "0.1.0",
+  "description": "Audit repetitive spreadsheet & email chores for Python automation ROI, generate a 4-week personalized coding curriculum, and scaffold ready-to-run pandas/openpyxl scripts offline.",
+  "author": {
+    "name": "Automata Class",
+    "url": "https://4eok.185.8.106.224.sslip.io/h/M106?utm_source=mcp-registry&utm_medium=manifest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qordjr2037-ctrl/python-excel-automation-mcp"
+  },
+  "homepage": "https://qordjr2037-ctrl.github.io/python-excel-automation-mcp/",
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/python-excel-automation-mcp.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/python-excel-automation-mcp.js"]
+    }
+  },
+  "tools": [
+    {
+      "name": "audit_chore_automation_roi",
+      "description": "Calculate annual hours saved, automation readiness score (0-100), and recommended Python stack for a repetitive Excel/CSV/email office chore."
+    },
+    {
+      "name": "generate_automation_curriculum",
+      "description": "Generate a personalized 4-week project-based Python learning curriculum tailored to a specific workplace spreadsheet or email task."
+    },
+    {
+      "name": "scaffold_python_chore_script",
+      "description": "Scaffold a clean, commented starter Python script (pandas/openpyxl/csv/email) with a verification test checklist for common office chores."
+    }
+  ]
+}

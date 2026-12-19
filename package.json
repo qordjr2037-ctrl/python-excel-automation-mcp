@@ -1,0 +1,22 @@
+{
+  "name": "python-excel-automation-mcp",
+  "version": "0.1.0",
+  "description": "Offline Python Excel, CSV & email chore automation ROI auditor, custom 4-week curriculum builder, and starter script scaffolder MCP server (Automata Class).",
+  "bin": {
+    "python-excel-automation-mcp": "bin/python-excel-automation-mcp.js"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "excel-automation",
+    "python-automation",
+    "spreadsheet",
+    "pandas",
+    "openpyxl",
+    "office-automation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qordjr2037-ctrl/python-excel-automation-mcp"
+  }
+}
