@@ -1,3 +1,12 @@
+# Free Python Excel & CSV Automation ROI Calculator & Starter Script Generator (Web Tool + MCP)
+
+> **[Launch Free 5-Second Browser ROI & Script Generator (No Login)](https://qordjr2037-ctrl.github.io/python-excel-automation-mcp/?src=gh-readme)** — Calculate hours saved from automating repetitive Excel/CSV/email chores and generate a ready-to-run `pandas`/`openpyxl` starter script + 4-week practice plan (free alternative to DataCamp / Automate the Boring Stuff).
+
+- **Try 1 Free 5-Second Custom Automation Curriculum:** [Automata Class Express](https://4eok.185.8.106.224.sslip.io/h/M106?src=gh-readme&utm_source=gh-readme&utm_medium=readme-cta)
+- **Live Free Web Tool:** https://qordjr2037-ctrl.github.io/python-excel-automation-mcp/?src=gh-readme
+
+---
+
 # Python Excel & Email Automation MCP (`python-excel-automation-mcp`)
 
 [![Glama MCP Server](https://glama.ai/mcp/servers/@qordjr2037-ctrl/python-excel-automation-mcp/badge)](https://glama.ai/mcp/servers/@qordjr2037-ctrl/python-excel-automation-mcp)
